@@ -14,3 +14,4 @@ ALTER TABLE public.waybills ALTER COLUMN clinic_name_snapshot DROP NOT NULL;
 ALTER TABLE public.waybills ALTER COLUMN transaction_type DROP NOT NULL;
 ALTER TABLE public.waybills ALTER COLUMN waybill_number DROP NOT NULL;
 NOTIFY pgrst, 'reload schema';
+overflow-x: hidden; max-width: 100%;

@@ -1,0 +1,2 @@
+# Newdioirsaliye.com
+Supabase bağlantılı 

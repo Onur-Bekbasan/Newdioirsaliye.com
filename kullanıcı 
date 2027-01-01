@@ -1,3 +1,16 @@
 ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS region TEXT;
 ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS username TEXT;
 NOTIFY pgrst, 'reload schema';
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS clinic_name TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS waybill_no TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS region TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS rep_name TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS type TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS notes TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS photo_url TEXT;
+ALTER TABLE public.waybills ADD COLUMN IF NOT EXISTS clinic_id INTEGER;
+ALTER TABLE public.waybills ALTER COLUMN region_id DROP NOT NULL;
+ALTER TABLE public.waybills ALTER COLUMN clinic_name_snapshot DROP NOT NULL;
+ALTER TABLE public.waybills ALTER COLUMN transaction_type DROP NOT NULL;
+ALTER TABLE public.waybills ALTER COLUMN waybill_number DROP NOT NULL;
+NOTIFY pgrst, 'reload schema';
